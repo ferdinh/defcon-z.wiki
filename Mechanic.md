@@ -1,4 +1,4 @@
-Mechanic outlines how the game performs its calculation. From determining how much casualties taken to how much science points are gathered. We focus mainly on using additive modifiers (percentage). Modifiers should not result in negative value unless stated otherwise. Therefore, if calculation results in negative value, assume the modifiers to be zero.
+Mechanic outlines how the game performs its calculation. From determining how much damage is taken/given to how much resource points are gathered. We focus mainly on using additive modifiers (percentage). Modifiers should not result in negative value unless stated otherwise. Therefore, if calculation results in negative value, assume the modifiers to be zero.
 
 Game’s core mechanic is divided into two main part. Resource Points and Science. Faction controller utilizes these components to attempt in defeating the opposition. Combat is highly dependent to Resource. When the game starts, each faction is given a kickoff value to each of the components. Calculation can be found in the documentation.
 
